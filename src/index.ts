@@ -3,12 +3,13 @@ import { readFileSync } from "node:fs";
 import chalk from "chalk";
 import { Command } from "commander";
 import { registerBase64 } from "./commands/base64.js";
+import { registerColor } from "./commands/color.js";
 import { registerExcuse } from "./commands/excuse.js";
 import { registerPersona } from "./commands/persona.js";
 import type { RegisterCommand } from "./types.js";
 
 /** Add new commands here (keep the list alphabetical to reduce merge conflicts). */
-const commands: RegisterCommand[] = [registerBase64, registerExcuse, registerPersona];
+const commands: RegisterCommand[] = [registerBase64, registerColor, registerExcuse, registerPersona];
 
 const { version } = JSON.parse(
   readFileSync(new URL("../package.json", import.meta.url), "utf8"),
