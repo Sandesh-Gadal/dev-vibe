@@ -87,6 +87,7 @@ Handy terminal tools contributed by the community.
 | --- | --- |
 | `dev-vibe base64 <text>` | Encode text to base64 |
 | `dev-vibe base64 -d <text>` | Decode base64 back to text |
+| `dev-vibe color "#ff8ae2"` or `dev-vibe color "rgb(255, 138, 226)"` | Convert hex and RGB, with a swatch in color terminals |
 
 Want to see your tool here? Build it! See below.
 
